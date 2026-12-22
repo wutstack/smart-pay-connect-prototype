@@ -25,7 +25,6 @@ export default defineConfig([
     },
     settings: {
       // ต้องรู้จัก tsconfig paths (alias @/*) + นามสกุล .ts/.tsx
-      // ไม่งั้น no-restricted-paths resolve import ผ่าน '@/...' ไม่ได้แล้วข้ามเงียบ
       'import-x/resolver-next': [
         createTypeScriptImportResolver({
           project: './tsconfig.app.json',
@@ -33,7 +32,7 @@ export default defineConfig([
       ],
     },
     rules: {
-      // กฎเหล็ก §6: ห้าม import ข้าม feature โดยตรง + shared ห้าม import จาก features/app
+      // กฎเหล็ก §6: ห้าม import ข้าม feature โดยตรง ห้าม import จาก features/app
       'import-x/no-restricted-paths': [
         'error',
         {
