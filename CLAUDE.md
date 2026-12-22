@@ -103,7 +103,7 @@ src/
 Work is split into phases (context limits + usage limits). The shared brain lives in:
 - `plan/plan.md` — full phase breakdown (created via `/kickoff`)
 - `plan/progress.md` — **start every session by reading this file** (section 1 = bootstrap instructions, phase table with ⬜/🔄/🔍/✅ marks, "บันทึกแก้แผน" log at the bottom). Update it before ending any session
-- Commands: `/kickoff` (first time — consultant surveys, main agent writes the plan), `/resume` (every later session), `/wrap-up` (stop mid-phase — save detailed state to progress.md so the next session can continue)
+- Commands: `/kickoff` (first time — consultant surveys, main agent writes the plan), `/resume` (every later session), `/hand-off` (stop mid-phase — save detailed state to progress.md so the next session can continue)
 - Never mark a phase ✅ or start the next phase without explicit user approval
 
 ## Conventions
